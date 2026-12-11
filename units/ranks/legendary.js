@@ -27,7 +27,7 @@ export const legendaryUnits = [
     }),
 
     // BuffState(전설적인)
-    unit("전설적인", "크래커", { rawcode: "h03H", atkSpeedBuff: 9 }),.-3
+    unit("전설적인", "크래커", { rawcode: "h03H", atkSpeedBuff: 9 }),
 
     unit("전설적인", "토키", { rawcode: "h087", atkSpeedBuff: 20, slow: 25 }),
     unit("전설적인", "슈가", { rawcode: "h037", manaRegen: 1.25 }),
